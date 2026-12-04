@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR code du site</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+           font-family: system-ui, sans-serif; background: #f5f7fa; color: #222; text-align: center; padding: 0 16px; }
+    .carte { background: #fff; border-radius: 12px; padding: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+    img { width: 260px; max-width: 80vw; height: auto; }
+    p { color: #555; }
+    .actions a, .actions button { margin: .4rem; padding: .6rem 1.2rem; border: 0; border-radius: 8px; background: #2563eb;
+           color: #fff; text-decoration: none; font-size: 1rem; cursor: pointer; }
+    @media print { body { background: #fff; } .actions { display: none; } .carte { box-shadow: none; } }
+  </style>
+</head>
+<body>
+  <div class="carte">
+    <h1>Scannez-moi</h1>
+    <img src="qr/qr-site.png" alt="QR code vers https://bolo658.github.io/BOLO658/">
+    <p>bolo658.github.io/BOLO658</p>
+  </div>
+  <div class="actions">
+    <button onclick="window.print()">Imprimer</button>
+    <a href="qr/qr-site.png" download>Télécharger (PNG)</a>
+    <a href="qr/qr-site.svg" download>Télécharger (SVG)</a>
+    <a href="index.html">Retour à l'accueil</a>
+  </div>
+</body>
+</html>
